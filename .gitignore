@@ -1,0 +1,35 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.tfvars
+
+# --- Terraform (le .terraform.lock.hcl SE COMMITE) ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+
+# --- Données (jamais dans Git) ---
+data/
+*.csv
+*.parquet
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
